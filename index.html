@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio | Vicente Valenzuela Torres</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Perfil profesional enfocado en disciplina, estrategia y crecimiento constante.">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Vue -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: #000;
+      color: #e5e5e5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .title {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .divider {
+      height: 1px;
+      background: #1a1a1a;
+      margin: 80px 0;
+    }
+  </style>
+</head>
+
+<body>
+<div id="app">
+
+  <!-- HERO -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative">
+
+    <div class="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1519389950473-47ba0277781c')] bg-cover bg-center"></div>
+
+    <div class="relative z-10 max-w-3xl">
+
+      <!-- TITULO PRINCIPAL -->
+      <h1 class="title text-4xl md:text-6xl font-bold mb-6 leading-tight">
+        Disciplina, estrategia y ejecución constante.
+      </h1>
+
+      <!-- SUBTEXTO -->
+      <p class="text-gray-400 text-lg mb-6">
+        Construyendo una base sólida en tecnología con enfoque en crecimiento, claridad y alto rendimiento.
+      </p>
+
+      <!-- NOMBRE DISCRETO -->
+      <p class="text-gray-600 text-sm tracking-widest mb-10">
+        VICENTE VALENZUELA TORRES
+      </p>
+
+      <div class="flex gap-4 justify-center">
+        <a href="#contacto" class="border border-white px-6 py-3 hover:bg-white hover:text-black transition">
+          Contacto
+        </a>
+        <a href="#habilidades" class="border border-gray-700 px-6 py-3 hover:border-white transition">
+          Perfil
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SOBRE MI -->
+  <section class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-6">Perfil</h2>
+    <p class="text-gray-400 leading-relaxed">
+      Soy un desarrollador de 21 años con base en Python, HTML, Java y Linux.
+      Me enfoco en aprender rápido, pensar estratégicamente y ejecutar con disciplina.
+      Mi formación en DUOC y experiencia como consejero de curso reflejan estructura, liderazgo y compromiso con el crecimiento constante.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="max-w-5xl mx-auto px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-10">Capacidades</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="border border-gray-800 p-6 hover:border-white transition">Python</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">HTML</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Java</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Linux</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Resolución de problemas</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Pensamiento estratégico</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Aprendizaje rápido</div>
+      <div class="border border-gray-800 p-6 hover:border-white transition">Liderazgo</div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FORTALEZAS -->
+  <section class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-6">Fortalezas</h2>
+
+    <div class="space-y-3 text-gray-400">
+      <p>• Experiencia como consejero de curso</p>
+      <p>• Mentalidad competitiva y orientada a objetivos</p>
+      <p>• Hábito constante de aprendizaje (lectura)</p>
+      <p>• Pensamiento estratégico y adaptabilidad</p>
+      <p>• Disciplina y enfoque a largo plazo</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ENFOQUE -->
+  <section class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-6">Enfoque</h2>
+
+    <p class="text-gray-400 leading-relaxed">
+      Me centro en construir soluciones claras, mejorar continuamente y adaptarme a nuevos desafíos.
+      Busco transformar conocimiento en ejecución efectiva mediante consistencia y enfoque.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CRECIMIENTO -->
+  <section class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-6">Crecimiento</h2>
+
+    <p class="text-gray-400 leading-relaxed">
+      Mi objetivo es desarrollar una base técnica sólida y evolucionar hacia roles de alto impacto.
+      Priorizo velocidad de aprendizaje, pensamiento estructurado y mejora constante.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="text-center px-6" data-aos="fade-up">
+    <h2 class="title text-2xl mb-6">Contacto</h2>
+
+    <p class="text-gray-500 mb-6">Disponible para oportunidades</p>
+
+    <div class="space-y-2 text-gray-400">
+      <p>Email: tu@email.com</p>
+      <p>GitHub: github.com/tuusuario</p>
+      <p>LinkedIn: linkedin.com/in/tuusuario</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <footer class="text-center text-gray-600 text-sm pb-6">
+    © 2026
+  </footer>
+
+</div>
+
+<script>
+  const { createApp } = Vue;
+  createApp({}).mount('#app');
+
+  AOS.init({
+    duration: 900,
+    once: true,
+    easing: 'ease-out-cubic'
+  });
+</script>
+
+</body>
+</html>
